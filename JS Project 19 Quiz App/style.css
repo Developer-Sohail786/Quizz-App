@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+}
+html,body{
+    height: 100%;
+}
+
+body {
+    background-color: rgb(3, 3, 53);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("https://www.shutterstock.com/image-vector/horizontal-banner-hands-people-solving-260nw-1049759054.jpg");
+    background-size: contain;
+}
+
+.container {
+    margin-top: 19px;
+    height: 23rem;
+    width: 25rem;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY5De6IQSIcMjnZNzdtNpov173cacaW5dC4Q&s");
+     background-size: contain;
+     border-radius: 15px;
+}
+
+h1 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    /* border-radius: 5px ; */
+}
+
+button {
+    height: 2.5rem;
+    width: 8rem;
+    border-radius: 12px;
+    border: none;
+    color: #fff;
+    background-color: rgb(3, 3, 53);
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(6, 6, 105);
+}
+
+.quiz {
+    height: 200px;
+    /* padding-bottom: 25px; */
+    padding-left: 17px;
+    display: flex;
+    flex-direction: column;
+    margin-top: -20px;
+    row-gap: 5px;
+    font-weight: bold
+}
+
+.score {
+    min-height: 100px;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.next-btn {
+    margin-top: 35px;
+}
